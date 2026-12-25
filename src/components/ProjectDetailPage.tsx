@@ -309,7 +309,7 @@ export default function ProjectDetailPage({
           </div>
           <div className='mt-5 flex shrink-0 flex-wrap gap-3 sm:mt-0'>
             <a
-              href={`https://api.whatsapp.com/send?phone=917337262831&text=${encodeURIComponent(`Hey! I want this final year project: ${project.title}`)}`}
+              href={`https://api.whatsapp.com/send?phone=917337262831&text=${encodeURIComponent(`Hey! I want this final year project: ${project.title}. Which language/tech stack would you like for this project? (e.g., Python, React, Flutter, Java, Node.js): `)}`}
               target='_blank'
               rel='noreferrer'
               className='inline-flex items-center gap-2 rounded-[3px] bg-emerald-400 px-5 py-2.5 text-xs font-bold text-[#03040a] transition-transform hover:-translate-y-0.5'

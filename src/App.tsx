@@ -87,7 +87,7 @@ export default function App() {
                 Contact
               </a>
               <a
-                href={`https://api.whatsapp.com/send?phone=917337262831&text=${encodeURIComponent('Hey! I want this final year project / website.')}`}
+                href={`https://api.whatsapp.com/send?phone=917337262831&text=${encodeURIComponent('Hey! I want a final year project / website. Preferred language/tech stack (e.g., Python, React, Flutter, Java, Node.js): ')}`}
                 target='_blank'
                 rel='noreferrer'
                 className='inline-flex items-center gap-1.5 rounded-[3px] bg-emerald-400 px-3 py-1.5 font-bold text-[#03040a] transition-transform hover:-translate-y-0.5'
@@ -120,7 +120,7 @@ export default function App() {
               </h2>
               <div className='mt-6 flex flex-wrap gap-x-10 gap-y-3 text-sm text-slate-300'>
                 <a
-                  href={`https://api.whatsapp.com/send?phone=917337262831&text=${encodeURIComponent('Hey! I want this final year project / website.')}`}
+                  href={`https://api.whatsapp.com/send?phone=917337262831&text=${encodeURIComponent('Hey! I want a final year project / website. Preferred language/tech stack (e.g., Python, React, Flutter, Java, Node.js): ')}`}
                   target='_blank'
                   rel='noreferrer'
                   className='inline-flex items-center gap-2 font-bold text-emerald-400 underline decoration-emerald-400/40 underline-offset-4 hover:text-emerald-300'
