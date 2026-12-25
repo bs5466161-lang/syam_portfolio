@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: "Courier Prime", "Courier New", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #f1ebe1;
+  color: #1f1b16;
+  font-family: "Courier Prime", "Courier New", ui-monospace, monospace;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background-color: #f1ebe1;
+  color: #1f1b16;
+  overflow-x: clip;
+}
