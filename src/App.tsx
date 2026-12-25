@@ -104,6 +104,14 @@ export default function App() {
                 Syam Surya Venkata Sai Kumar
               </h2>
               <div className='mt-6 flex flex-wrap gap-x-10 gap-y-3 text-sm text-slate-300'>
+                <a
+                  href={`https://wa.me/917337262831?text=${encodeURIComponent('Hey! I want this final year project / website.')}`}
+                  target='_blank'
+                  rel='noreferrer'
+                  className='font-bold text-emerald-400 underline decoration-emerald-400/40 underline-offset-4 hover:text-emerald-300'
+                >
+                  WhatsApp (+91 7337262831) ↗
+                </a>
                 <a href='mailto:bs54661611@gmail.com' className='underline decoration-white/25 underline-offset-4 hover:text-white'>
                   bs54661611@gmail.com
                 </a>

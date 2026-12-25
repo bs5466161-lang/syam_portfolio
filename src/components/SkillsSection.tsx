@@ -1,4 +1,4 @@
-import { useRef } from 'react'
+add thimport { useRef } from 'react'
 import { motion, useScroll, useTransform } from 'motion/react'
 import { PROJECTS } from '@/data/projects'
 
@@ -231,28 +231,12 @@ export default function SkillsSection({ onSelectProject }: SkillsSectionProps) {
 
           <div className='self-start rounded-[6px] border border-white/10 bg-white/[0.04] p-6 backdrop-blur-md'>
             <p className='text-xs uppercase tracking-[0.08em] text-blue-400'>Education</p>
-            <div className='mt-4 space-y-4'>
-              <div className='border-b border-white/10 pb-3'>
-                <p className='text-base font-bold text-white'>
-                  B.C.A – Bachelor of Computer Applications
-                </p>
-                <p className='mt-1 text-xs text-slate-300'>
-                  Veda College Tatipaka, Adikavi Nannaya University · Mar 2026 · CGPA: 8.3
-                </p>
-              </div>
-              <div className='border-b border-white/10 pb-3'>
-                <p className='text-base font-bold text-white'>Board of Intermediate</p>
-                <p className='mt-1 text-xs text-slate-300'>
-                  Sasi Junior College, Palakollu · Mar 2023 · GPA: 72.2%
-                </p>
-              </div>
-              <div>
-                <p className='text-base font-bold text-white'>SSC</p>
-                <p className='mt-1 text-xs text-slate-300'>
-                  Gowtham Model School, Malkipuram · Mar 2021 · GPA: 93.8%
-                </p>
-              </div>
-            </div>
+            <p className='mt-2 text-lg font-bold text-white'>
+              B.C.A – Bachelor of Computer Applications
+            </p>
+            <p className='mt-1 text-sm text-slate-300'>
+              Veda College Tatipaka, Adikavi Nannaya University · Mar 2026 · CGPA: 8.3
+            </p>
           </div>
         </div>
       </div>
